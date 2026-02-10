@@ -1,0 +1,5 @@
+outs:
+- md5: 99d109adfacb24769388332fd42bdc4b
+  size: 66888
+  hash: md5
+  path: applications.csv

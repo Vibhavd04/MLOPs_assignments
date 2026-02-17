@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/Vibha.Dambal/Downloads/MLOPs_assignment/mlruns/1/models/m-37013e2df9c24f69926d8694c6b1b6ff/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.9.0
+model_id: m-37013e2df9c24f69926d8694c6b1b6ff
+model_size_bytes: 864
+model_uuid: m-37013e2df9c24f69926d8694c6b1b6ff
+prompts: null
+run_id: e898e8483a674547a9c398e046299805
+utc_time_created: '2026-02-10 14:38:02.826296'
